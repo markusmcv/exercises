@@ -1,4 +1,4 @@
-# 🧑‍💻 Exercises — @markusmcv
+## 🧑‍💻 Exercises — @markusmcv
 
 > Repositório de exercícios organizados por área, tema e nível de dificuldade.  
 > Cada solução é documentada com explicação, raciocínio e referências.
