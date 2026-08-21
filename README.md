@@ -1,4 +1,4 @@
-# 🏋️ Exercises — @markusmcv
+#🧑‍💻 Exercises — @markusmcv
 
 > Repositório de exercícios organizados por área, tema e nível de dificuldade.  
 > Cada solução é documentada com explicação, raciocínio e referências.
@@ -10,14 +10,14 @@
 ```
 exercises/
 │
-├── 🐍 python/
+├──  python/
 │   ├── 01_basics/
 │   ├── 02_oop/
 │   ├── 03_functional/
 │   ├── 04_advanced/
 │   └── README.md
 │
-├── 🗄️ sql/
+├──  sql/
 │   ├── 01_select_basics/
 │   ├── 02_joins/
 │   ├── 03_aggregations/
@@ -25,35 +25,35 @@ exercises/
 │   ├── 05_window_functions/
 │   └── README.md
 │
-├── 📊 data_analysis/
+├──  data_analysis/
 │   ├── 01_numpy/
 │   ├── 02_pandas/
 │   ├── 03_matplotlib/
 │   ├── 04_seaborn/
 │   └── README.md
 │
-├── 🤖 machine_learning/
+├──  machine_learning/
 │   ├── 01_supervised/
 │   ├── 02_unsupervised/
 │   ├── 03_evaluation/
 │   ├── 04_feature_engineering/
 │   └── README.md
 │
-├── 🧠 deep_learning/
+├──  deep_learning/
 │   ├── 01_neural_networks/
 │   ├── 02_cnn/
 │   ├── 03_rnn/
 │   ├── 04_transformers/
 │   └── README.md
 │
-├── 📐 math/
+├──  math/
 │   ├── 01_linear_algebra/
 │   ├── 02_calculus/
 │   ├── 03_statistics/
 │   ├── 04_probability/
 │   └── README.md
 │
-└── 🛠️ algorithms/
+└──  algorithms/
     ├── 01_sorting/
     ├── 02_searching/
     ├── 03_data_structures/
@@ -62,7 +62,7 @@ exercises/
 
 ---
 
-## 🎯 Níveis de Dificuldade
+## Níveis de Dificuldade
 
 | Badge | Nível | Descrição |
 |---|---|---|
@@ -73,15 +73,15 @@ exercises/
 
 ---
 
-## 📋 Como os exercícios são organizados
+## Como os exercícios são organizados
 
 Cada exercício segue o padrão:
 
 ```
 area/nivel_titulo/
-├── README.md        # Enunciado + explicação + referências
-├── solution.ipynb   # Solução comentada em Jupyter
-└── solution.py      # Versão Python pura (quando aplicável)
+├── # Enunciado + referências
+├── solution.ipynb   # Solução  em Jupyter com comentários pertinentes  
+
 ```
 
 ### Exemplo de README de exercício
@@ -109,17 +109,17 @@ area/nivel_titulo/
 
 | Área | Exercícios | Concluídos |
 |---|---|---|
-| 🐍 Python | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 🗄️ SQL | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 📊 Data Analysis | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 🤖 Machine Learning | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 🧠 Deep Learning | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 📐 Math | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
-| 🛠️ Algorithms | ![](https://progress-bar.dev/0/?title=0/20) | 0/20 |
+|  Python | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  SQL | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  Data Analysis | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  Machine Learning | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  Deep Learning | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  Math | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
+|  Algorithms | ![](https://progress-bar.dev/0/?title=0/20) | 0/0 |
 
 ---
 
-## 🚀 Como usar este repositório
+## Como usar este repositório
 
 ```bash
 # Clonar o repositório
@@ -134,7 +134,7 @@ jupyter notebook python/01_basics/
 
 ---
 
-## 🤝 Contribuições
+## Contribuições
 
 Sugestões de exercícios são bem-vindas!  
 Abra uma **Issue** com o título `[Sugestão] Nome do exercício` e descreva o que gostaria de ver.
@@ -143,6 +143,6 @@ Abra uma **Issue** com o título `[Sugestão] Nome do exercício` e descreva o q
 
 <div align="center">
 
-*Feito com 🧠 matemática e ☕ café*
+*Sinta-se avontade esse espaço e use esse repositorio com carinho, aquele abraço.*
 
 </div>
