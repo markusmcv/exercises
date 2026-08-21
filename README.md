@@ -143,6 +143,6 @@ Abra uma **Issue** com o título `[Sugestão] Nome do exercício` e descreva o q
 
 <div align="center">
 
-*Sinta-se avontade esse espaço e use esse repositorio com carinho, aquele abraço.*
+*Sinta-se à vontade neste espaço e use este repositório com carinho, um abraço.*
 
 </div>
